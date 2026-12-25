@@ -1,6 +1,16 @@
-# GenByte Hub — Learning Management System
+# GenByte
 
-React + Tailwind rebuild of Mohamed Nasser's own GenByte project (github.com/monaserr/genbyte, live at genbyte-five.vercel.app — originally React + Express + MongoDB with JWT auth, glassmorphism UI). This version presents the student experience — subjects by year, summaries/exams/lectures, study tasks and a working GPA calculator — with demo data and no backend wired up.
+React + Vite + Tailwind build of Mohamed Nasser's own GenByte project
+(github.com/monaserr/genbyte), restoring his original design and code:
+light lavender/purple theme by default (deep-green dark theme on toggle),
+the hexagon "G" logo, Landing → Login → Student Dashboard flow, and the
+dashboard sections Overview, Subjects, My Tasks, Assignments,
+GPA Calculator and Uni Links.
+
+This static build uses demo data in the same shape as his backend Subject
+model and demo sign-in (no backend wired up), so every interaction works:
+year filtering, summaries/exams/videos modals, tasks with progress,
+assignments, university links, and a live animated GPA calculator.
 
 ## Stack
 React 19 · Vite 6 · Tailwind CSS 3 · Framer Motion
@@ -16,15 +26,6 @@ npm run dev
 npm run build
 npm run preview
 ```
-
-## Features
-- Subjects filtered by year (1–4) with search
-- Interactive GPA calculator (add/remove courses, credit-weighted)
-- Study-task checklist with progress
-- Glassmorphism UI, Framer Motion animations, fully responsive
-
-## Photos
-Real photos bundled in `public/images/`, sourced from Unsplash (https://unsplash.com/license) — free to use under the Unsplash License. No hotlinks; all images ship with the project.
 
 ## Author
 Mohamed Nasser — https://github.com/monaserr

@@ -1,5 +1,13 @@
-import React from 'react'
+import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import App from './App.jsx'
 import './index.css'
-createRoot(document.getElementById('root')).render(<React.StrictMode><App/></React.StrictMode>)
+import App from './App.jsx'
+
+// Default theme = light on open, exactly as Mohamed's original main.jsx.
+document.documentElement.setAttribute('data-theme', 'light')
+
+createRoot(document.getElementById('root')).render(
+  <StrictMode>
+    <App />
+  </StrictMode>,
+)

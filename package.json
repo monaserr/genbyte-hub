@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "GenByte Hub \u2014 learning management system for university students: subjects by year, summaries, exams, tasks and a GPA calculator.",
+  "description": "GenByte \u2014 summaries, exams, videos, GPA calculator, and university links, all in one place, built by students for students.",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
